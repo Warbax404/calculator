@@ -255,7 +255,7 @@ wstring CCalcEngine::GroupDigitsPerRadix(wstring_view numberString, uint32_t rad
     case 10:
         return GroupDigits(wstring{ m_groupSeparator }, m_decGrouping, numberString, (L'-' == numberString[0]));
     case 8:
-        return GroupDigits(L" ", { 3, 0 }, numberString);
+        return wstring{ numberString };
     case 2:
     case 16:
         return GroupDigits(L" ", { 4, 0 }, numberString);
